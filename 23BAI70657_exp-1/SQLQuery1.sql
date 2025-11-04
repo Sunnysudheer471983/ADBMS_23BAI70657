@@ -1,0 +1,4 @@
+CREATE DATABASE Hiii
+USE Hiii
+CREATE TABLE Employee( Emp_ID INT, Emp_Name VARCHAR)
+SELECT *FROM Employee
